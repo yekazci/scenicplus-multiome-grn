@@ -9,6 +9,7 @@
 !*.R
 !*.r
 !*.sh
+!*.md
 
 # Allow directories (required to traverse folders and add files selectively)
 !*/
